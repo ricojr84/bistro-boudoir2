@@ -3,6 +3,22 @@
 ## Overview
 This guide will help you deploy your Bistro Boudoir website to replace your existing Canva website at `bistroboudoir.be`.
 
+## Connect the Instagram Feed
+
+The site loads the four newest posts from `@ricopehangko` through a server-side Vercel Function. The Unified Login access token stays on the server and is not sent to visitors' browsers.
+
+1. Sign in to Instagram as `@ricopehangko`. Meta's API requires a professional account (Business or Creator). If Instagram rejects the password, use **Forgot password?** on Instagram and complete recovery there; never send the password or recovery code in chat.
+2. In Meta for Developers, open **TestBoudoir** (app ID `1481676434157207`) and confirm its business portfolio is **Ricopehangko**. The app and portfolio are already set up.
+3. Open **Instagram → API setup with Unified login**. Keep the existing selected configuration (`1524874139502871`) and account `@ricopehangko` (`17841411130750342`). Do not create another configuration. The required scopes in the existing configuration are `instagram_basic` and `instagram_manage_messages`; an ad account is not needed for this feed.
+4. Confirm the Instagram Tester invitation has been accepted. It was previously accepted, and the account appeared in the token table. Meta's tester flow requires an Instagram professional account and an accepted invite.
+5. In **Generate access tokens**, click **Generate token** on the `@ricopehangko` row and sign in to that Instagram account. Copy the token directly from Meta when it appears; Meta shows it only once. Do not send it in chat or put it in frontend code.
+6. In Vercel, open the Bistro Boudoir project → **Settings → Environment Variables**. Add `INSTAGRAM_ACCESS_TOKEN` with the token and `INSTAGRAM_ACCOUNT_ID` with `17841411130750342`. Select Production (and Preview if you want to test previews), save, and redeploy.
+7. Open `https://<your-deployed-site>/api/instagram-feed`. A successful response contains a `posts` array. Then open the website and scroll below the Gallery to the Instagram section; it should show up to four recent posts.
+
+The endpoint calls `graph.facebook.com` using the Instagram account ID and the server-side access token. Keep the token server-side; never put it in frontend code or in a variable whose name starts with `VITE_`. Meta says Standard Access is enough to test with people who have an app role. Connecting other Instagram accounts without an app role requires Advanced Access through App Review and Live mode.
+
+For local development, copy `.env.example` to `.env.local` and add a token there. Vite itself does not run Vercel Functions; use Vercel's local development command to run the endpoint.
+
 ---
 
 ## Step-by-Step: Replace Canva Website with Your New Site
