@@ -70,15 +70,6 @@ export interface Translations {
     photoAlt: string;
     videoAlt: string;
   };
-  instagram: {
-    eyebrow: string;
-    title: string;
-    description: string;
-    follow: string;
-    postAlt: string;
-    liveNote: string;
-    unavailable: string;
-  };
   suggestions: {
     title: string;
     comingSoon: string;

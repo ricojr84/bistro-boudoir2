@@ -129,15 +129,6 @@ export const CONTENT: Record<string, Translations> = {
       photoAlt: 'Foto van Bistro Boudoir',
       videoAlt: 'Video van Bistro Boudoir'
     },
-    instagram: {
-      eyebrow: 'VOLG ONS · INSTAGRAM',
-      title: 'Een tafel vol verhalen.',
-      description: 'Van het eerste aperitief tot het laatste dessert. Ontdek wat er leeft bij Bistro Boudoir.',
-      follow: 'Volg @ricopehangko',
-      postAlt: 'Moment uit Bistro Boudoir',
-      liveNote: 'Recente berichten verschijnen hier automatisch',
-      unavailable: 'Bekijk onze nieuwste beelden op Instagram.'
-    },
     suggestions: {
       title: 'Onze Suggesties',
       comingSoon: 'Binnenkort',
@@ -311,15 +302,6 @@ export const CONTENT: Record<string, Translations> = {
       photoAlt: 'Photo du Bistro Boudoir',
       videoAlt: 'Vidéo du Bistro Boudoir'
     },
-    instagram: {
-      eyebrow: 'SUIVEZ-NOUS · INSTAGRAM',
-      title: 'Des histoires autour de la table.',
-      description: 'De l’apéritif au dessert, découvrez la vie du Bistro Boudoir.',
-      follow: 'Suivre @ricopehangko',
-      postAlt: 'Un moment au Bistro Boudoir',
-      liveNote: 'Les publications récentes apparaissent ici automatiquement',
-      unavailable: 'Retrouvez nos dernières images sur Instagram.'
-    },
     suggestions: {
       title: 'Nos Suggestions',
       comingSoon: 'Bientôt',
@@ -492,15 +474,6 @@ export const CONTENT: Record<string, Translations> = {
       next: 'Next photo',
       photoAlt: 'Photo of Bistro Boudoir',
       videoAlt: 'Video of Bistro Boudoir'
-    },
-    instagram: {
-      eyebrow: 'FOLLOW US · INSTAGRAM',
-      title: 'Stories around the table.',
-      description: 'From the first aperitif to dessert, see what’s happening at Bistro Boudoir.',
-      follow: 'Follow @ricopehangko',
-      postAlt: 'A moment at Bistro Boudoir',
-      liveNote: 'Recent posts appear here automatically',
-      unavailable: 'See our latest moments on Instagram.'
     },
     suggestions: {
       title: 'Our Suggestions',

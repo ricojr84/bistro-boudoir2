@@ -5,7 +5,6 @@ import { Hero } from './components/Hero';
 import { Story } from './components/Story';
 import { Menu } from './components/Menu';
 import { Gallery } from './components/Gallery';
-import { InstagramFeed } from './components/InstagramFeed';
 import { Contact } from './components/Contact';
 import { Map } from './components/Map';
 import { Footer } from './components/Footer';
@@ -58,7 +57,6 @@ const App: React.FC = () => {
       <Story t={t} />
       <Menu t={t} lang={lang} />
       <Gallery t={t} />
-      <InstagramFeed t={t} />
       <Contact t={t} />
       <Map t={t} />
       <Footer t={t} />
